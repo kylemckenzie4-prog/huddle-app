@@ -2,9 +2,9 @@
 // League responses, invites, login and runtime settings are never cached.
 const ROOT=self.registration.scope
 const PREFIX='huddle-static-'+new URL(ROOT).pathname+'-'
-const BUILD='7348d5d51d451f06'
+const BUILD='c579dbae0c81454f'
 const CACHE=PREFIX+BUILD
-const files={"index.html":"608f010376a240c8b786b3debea385da2138a85c97e1967a9197bc56c720d509","huddle-7348d5d51d451f06.js":"5fba6859cf0341b1059b88e64315fe3ab59dbe198e666be0aced033a1e216108","huddle-7348d5d51d451f06.css":"c90ee0319b0a62dbf1031a7ef37359308cae41d4486976375bb09e1ef2ec5f90","boot.js":"1eb775cf4a70335864de67157bc227890f25a2f8f976c7afd4db7f1a9e83bdff","icon-192.png":"76dfb9ecc92688c2a4f3d84cdd1634b0cfda86f5c332e05691cb1f1a8b2d2a59","icon-512.png":"3351312af0b6f8f7345974e8c052b96feffb4aa0cb14ae4e8bf52e9c75b8bdee","maskable-512.png":"aee25033e8df5da5cfa9d6645265891f0c575cb640408bdea1f6a0d95fed04e4","apple-touch-icon.png":"9dc31f8b537319345cd399c3a3d5851361f28c4ad12f655ba2f67ad85d6e625d","manifest.webmanifest":"2ba9fa6939451636418575a2adab535a333b9ad89198d0cf9b28d9f06135408f","stadium.webp":"bdd400db1a5a4573f46c8d54e34a591b99de0fe899b75da83ae368860ead1f0a"}
+const files={"index.html":"b194fb1aa7782eb97094b04a934cba437976e4db3a1e9f0f4c41c6f42593dc28","huddle-c579dbae0c81454f.js":"80ed22944569265fb275fb70853d14aac80b1ec6f4189803a27abe3ce6698083","huddle-c579dbae0c81454f.css":"c90ee0319b0a62dbf1031a7ef37359308cae41d4486976375bb09e1ef2ec5f90","boot.js":"1eb775cf4a70335864de67157bc227890f25a2f8f976c7afd4db7f1a9e83bdff","icon-192.png":"76dfb9ecc92688c2a4f3d84cdd1634b0cfda86f5c332e05691cb1f1a8b2d2a59","icon-512.png":"3351312af0b6f8f7345974e8c052b96feffb4aa0cb14ae4e8bf52e9c75b8bdee","maskable-512.png":"aee25033e8df5da5cfa9d6645265891f0c575cb640408bdea1f6a0d95fed04e4","apple-touch-icon.png":"9dc31f8b537319345cd399c3a3d5851361f28c4ad12f655ba2f67ad85d6e625d","manifest.webmanifest":"2ba9fa6939451636418575a2adab535a333b9ad89198d0cf9b28d9f06135408f","stadium.webp":"bdd400db1a5a4573f46c8d54e34a591b99de0fe899b75da83ae368860ead1f0a"}
 const assets=new Set(Object.keys(files).map(name=>new URL(name,ROOT).href))
 const index=new URL('index.html',ROOT).href
 self.addEventListener('install',e=>e.waitUntil((async()=>{
